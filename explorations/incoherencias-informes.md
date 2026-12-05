@@ -1,6 +1,6 @@
 # Lo que no cuadra: incoherencias en los informes del MAPA
 
-*Exploración de datos · 55 informes del MAPA, 28.11.2025 a 26.11.2026 · actualizada el 26.11.2026*
+*Exploración de datos · 56 informes del MAPA, 28.11.2025 a 03.12.2026 · actualizada el 05.12.2026*
 
 **En casi un año de informes semanales sobre la peste porcina africana en Cataluña hay cuatro errores aritméticos, una cifra copiada de la semana anterior, al menos cuatro cambios de categoría o de área sin explicación y ningún desglose de los positivos por vía de detección.** Ninguna de estas incoherencias altera por sí sola el orden de magnitud del recuento. Juntas, muestran que los informes no son un registro estable, sino un recuento que se rehace cada semana y cuyas reglas cambian por el camino sin aviso.
 
@@ -33,6 +33,7 @@ Las diferencias de 2, 3 y 25 animales son pequeñas frente al total, pero indica
 
 - **Focos (12.11.2026).** El texto dice que "el total de focos asciende a 81"; el pie del mapa 1 habla de "los 82 focos".
 - **Fecha de la nota anterior.** El informe del 19.03.2026 se presenta como actualización "desde el 5 de marzo", cuando el anterior es del 12 de marzo. El del 22.10.2026 dice "desde el 8 de octubre", cuando el anterior es del 15 de octubre. En ambos casos las cifras sí cuadran con el informe inmediatamente anterior, así que parece un texto reutilizado sin actualizar.
+- **Una frase que se repite (26.11 y 03.12.2026).** Los dos informes describen los hallazgos con la misma frase: "restos de cadáveres en el medio, con excepción del hallazgo de un cadáver entero de jabalí, en el municipio de Barcelona". Puede ser una coincidencia, pero también un texto reutilizado sin revisar, como en los casos anteriores. El informe del 03.12.2026, además, agrupa en "un nuevo foco" 13 casos repartidos por cinco municipios distantes entre sí (de Cerdanyola del Vallès a Sant Feliu de Llobregat).
 - **Total que falta (02.12.2025).** El segundo informe anuncia 7 casos nuevos, pero no da el total acumulado de positivos.
 
 ## 3. Categorías que cambian sin aviso
@@ -75,12 +76,12 @@ Ninguna de estas incoherencias, por separado, es un escándalo. Son el tipo de e
 2. ¿Hay un registro consolidado de la serie, con las correcciones aplicadas?
 3. ¿Qué abarca "los alrededores" de las zonas restringidas, y cuántas capturas se hacen dentro y fuera del perímetro vallado?
 4. ¿El salto de 281 capturados del 26.02.2026 incluye animales abatidos en semanas anteriores?
-5. ¿Cuántos de los 458 positivos son animales capturados o abatidos, y cuántos cadáveres o restos?
+5. ¿Cuántos de los 471 positivos son animales capturados o abatidos, y cuántos cadáveres o restos?
 6. ¿Cuántos focos había a 12.11.2026: 81 u 82?
 7. ¿Cuál es el total correcto de negativos a 19.11.2026: 15.283 o 15.308?
 
 ## Fuentes y método
 
-- Informes del MAPA, *Actualización de la situación de Peste Porcina Africana en jabalíes silvestres en Cataluña*, 28.11.2025 a 26.11.2026, en `reports/`.
+- Informes del MAPA, *Actualización de la situación de Peste Porcina Africana en jabalíes silvestres en Cataluña*, 28.11.2025 a 03.12.2026, en `reports/`.
 - Las sumas se han comprobado informe a informe a partir del párrafo de cifras de cada nota. Los datos, con las correcciones aplicadas y documentadas, están en `data.js`; las cifras tal como se publicaron, en `ppa_catalunya_informes.csv`.
 - Relacionado: `positivos_por_via_de_deteccion.md` y `desde-agosto-solo-muertos.md`.
