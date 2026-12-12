@@ -101,4 +101,5 @@ window.REPORTS = [
             ca: "19 positius nous, tots restes: 17 amb més de 5 mesos de mort i 2 d’entre 6 i 16 setmanes. El Ministeri atribueix l’augment a la intensificació de la cerca de restes. Les categories de l’informe sumen 15.283, no els 15.308 indicats. Aquí s’utilitzen les categories." } },
   { date: "2026-11-26", pos: 458, neg: 15542, cap: 13183, pas: 2359 },
   { date: "2026-12-03", pos: 471, neg: 15790, cap: 13370, pas: 2420 },
+  { date: "2026-12-10", pos: 493, neg: 16041, cap: 13573, pas: 2468 },
 ];

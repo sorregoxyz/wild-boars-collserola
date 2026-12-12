@@ -187,7 +187,10 @@
 
 <div id="tip" role="tooltip"></div>
 
-<script src="data.js"></script>
+<script>
+  // Load data.js with a cache-busting query so browsers always get the latest report.
+  document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');
+</script>
 <script>
 (function () {
   const CATS = ["pos", "pas", "cap", "unc"];
