@@ -102,4 +102,9 @@ window.REPORTS = [
   { date: "2026-11-26", pos: 458, neg: 15542, cap: 13183, pas: 2359 },
   { date: "2026-12-03", pos: 471, neg: 15790, cap: 13370, pas: 2420 },
   { date: "2026-12-10", pos: 493, neg: 16041, cap: 13573, pas: 2468 },
+  { date: "2026-12-17", pos: 516, neg: 16342, cap: 13803, pas: 2539,
+    note: { en: "23 new positives, all remains; one comes from a carcass only 5 to 6 days old (Sant Just Desvern), the first recent death the reports date since the summer.",
+            es: "23 positivos nuevos, todos restos; uno procede de un cadáver de solo 5 o 6 días (Sant Just Desvern), la primera muerte reciente que los informes datan desde el verano.",
+            ca: "23 positius nous, tots restes; un prové d’un cadàver de només 5 o 6 dies (Sant Just Desvern), la primera mort recent que els informes daten des de l’estiu." } },
+  { date: "2026-12-23", pos: 524, neg: 16578, cap: 14014, pas: 2564 },
 ];
